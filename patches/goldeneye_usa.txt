@@ -1,0 +1,10 @@
+# GoldenEye 007 (USA): own view for each player in split-screen multiplayer.
+# Views are the scissor boxes the game sets for each player (framebuffer
+# pixels, x0 y0 x1 y1, x1/y1 not included), player 1 first.
+name   = GoldenEye 007 (USA)
+code   = NGEE
+crc    = DCBC50D1 09FD1AA3
+screen = 320 240
+layout = 4 players, scale 2: 0 10 159 119 | 161 10 320 119 | 0 121 159 230 | 161 121 320 230
+layout = 3 players, scale 2: 0 10 159 119 | 161 10 320 119 | 0 121 159 230
+layout = 2 players, scale 2: 0 10 320 119 | 0 121 320 230

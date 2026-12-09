@@ -1,0 +1,93 @@
+{
+  "name": "NUS0",
+  "console": "Nintendo 64",
+  "status": "beta",
+  "version": "0.1.0",
+  "updated": "2026-12-09",
+  "suites": [
+    {
+      "name": "n64-systemtest",
+      "expected": 4637,
+      "executed": 4637,
+      "pass": 4637,
+      "fail": 0,
+      "skip": 0,
+      "missing": 0,
+      "commit": "c9582e8",
+      "date": "2026-12-09",
+      "command": "cargo test --release --test test_roms -- --nocapture",
+      "where": "local",
+      "note": ""
+    },
+    {
+      "name": "n64-systemtest timing",
+      "expected": 1604,
+      "executed": 1604,
+      "pass": 1604,
+      "fail": 0,
+      "skip": 0,
+      "missing": 0,
+      "commit": "c9582e8",
+      "date": "2026-12-09",
+      "command": "cargo test --release --test test_roms -- --nocapture",
+      "where": "local",
+      "note": "timing build"
+    },
+    {
+      "name": "n64-systemtest cycle",
+      "expected": 13,
+      "executed": 13,
+      "pass": 13,
+      "fail": 0,
+      "skip": 0,
+      "missing": 0,
+      "commit": "c9582e8",
+      "date": "2026-12-09",
+      "command": "cargo test --release --test test_roms -- --nocapture",
+      "where": "local",
+      "note": "timing build"
+    },
+    {
+      "name": "Dillon's n64-tests",
+      "expected": 26,
+      "executed": 26,
+      "pass": 26,
+      "fail": 0,
+      "skip": 0,
+      "missing": 0,
+      "commit": "c9582e8",
+      "date": "2026-12-09",
+      "command": "cargo test --release --test test_roms -- --nocapture",
+      "where": "local",
+      "note": ""
+    },
+    {
+      "name": "PeterLemon CPUTest",
+      "expected": 112,
+      "executed": 112,
+      "pass": 111,
+      "fail": 1,
+      "skip": 0,
+      "missing": 0,
+      "commit": "c9582e8",
+      "date": "2026-12-09",
+      "command": "cargo test --release --test test_roms -- --nocapture",
+      "where": "local",
+      "note": "ExceptionCompareDisabled (2 of its 5 timer runs) is still different: an unresolved measurement gap, not a proven-wrong test"
+    },
+    {
+      "name": "PeterLemon RDP",
+      "expected": 129,
+      "executed": 129,
+      "pass": 124,
+      "fail": 0,
+      "skip": 5,
+      "missing": 0,
+      "commit": "c07131a",
+      "date": "2026-12-09",
+      "command": "cargo test --release --test peterlemon_rdp -- --nocapture",
+      "where": "local",
+      "note": "pixel-exact vs the screenshots, clean-room RDP (2026-12-09); 5 skips: 3 with proofs the harness re-checks, the 2 Cube ROMs (17/16 px slivers) NOT proven, capped (see CUBE_PROOF)"
+    }
+  ]
+}

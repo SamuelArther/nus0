@@ -1,0 +1,11 @@
+# Perfect Dark (USA, Rev 1): own view for each player in 4-player Combat
+# Simulator. Views are the scissor boxes the game sets for each player
+# (framebuffer pixels, x0 y0 x1 y1, x1/y1 not included), player 1 first.
+# The screen is 320x220; the two depth buffers overlap by 110 rows.
+name   = Perfect Dark (USA, Rev 1)
+code   = NPDE
+crc    = 41F2B98F B458B466
+screen = 320 220
+layout = 4 players, scale 2: 0 0 159 109 | 160 0 320 109 | 0 110 159 220 | 160 110 320 220
+layout = 3 players, scale 2: 0 0 159 109 | 160 0 320 109 | 0 110 159 220
+layout = 2 players, scale 2: 0 0 320 109 | 0 110 320 220

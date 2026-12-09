@@ -1,0 +1,15 @@
+[package]
+name = "nus0"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+# Fast builds for playing: the whole program optimised as one piece.
+# (debug = "line-tables-only" only adds line numbers for profilers; the code is the same.)
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = "line-tables-only"
